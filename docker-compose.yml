@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+
+  ai-learning-platform:
+
+    build: .
+
+    container_name: ai-learning-platform
+
+    ports:
+      - "8501:8501"
+
+    env_file:
+      - .env
+
+    volumes:
+      - .:/app
+
+    restart: unless-stopped
